@@ -1,0 +1,86 @@
+inv: DRC errors = 0
+nand2: DRC errors = 0
+nor2: DRC errors = 0
+tg: DRC errors = 0
+aoi22: DRC errors = 0
+cg2f: DRC errors = 0
+ck2f: DRC errors = 0
+dffq: DRC errors = 0
+
+== inv: 2 transistors extracted from layout
+    M1000 Y A gnd gnd CMOSN w=0.54u l=0.18u
+    M1001 Y A vdd vdd CMOSP w=1.08u l=0.18u
+   logic mismatches layout vs schematic: 0 / 4
+   worst delay  schematic   44.0 ps | layout (with parasitics)   54.0 ps  (+23%)
+
+== nand2: 4 transistors extracted from layout
+    M1000 a_10_10# A gnd gnd CMOSN w=1.08u l=0.18u
+    M1001 vdd B Y vdd CMOSP w=1.08u l=0.18u
+    M1002 Y B a_10_10# gnd CMOSN w=1.08u l=0.18u
+    M1003 Y A vdd vdd CMOSP w=1.08u l=0.18u
+   logic mismatches layout vs schematic: 0 / 8
+   worst delay  schematic   50.0 ps | layout (with parasitics)   76.0 ps  (+52%)
+
+== nor2: 4 transistors extracted from layout
+    M1000 Y A gnd gnd CMOSN w=0.54u l=0.18u
+    M1001 Y B a_10_56# vdd CMOSP w=2.16u l=0.18u
+    M1002 gnd B Y gnd CMOSN w=0.54u l=0.18u
+    M1003 a_10_56# A vdd vdd CMOSP w=2.16u l=0.18u
+   logic mismatches layout vs schematic: 0 / 8
+   worst delay  schematic   54.0 ps | layout (with parasitics)   72.0 ps  (+33%)
+
+== tg: 2 transistors extracted from layout
+    M1000 Y EN X gnd CMOSN w=0.54u l=0.18u
+    M1001 Y ENB X vdd CMOSP w=1.08u l=0.18u
+   logic mismatches layout vs schematic: 0 / 8
+   worst delay  schematic   30.0 ps | layout (with parasitics)   36.0 ps  (+20%)
+
+== aoi22: 8 transistors extracted from layout
+    M1000 gnd D a_30_10# gnd CMOSN w=1.08u l=0.18u
+    M1001 a_10_10# A gnd gnd CMOSN w=1.08u l=0.18u
+    M1002 a_1_56# B vdd vdd CMOSP w=2.16u l=0.18u
+    M1003 a_30_10# C Y gnd CMOSN w=1.08u l=0.18u
+    M1004 Y B a_10_10# gnd CMOSN w=1.08u l=0.18u
+    M1005 a_1_56# D Y vdd CMOSP w=2.16u l=0.18u
+    M1006 vdd A a_1_56# vdd CMOSP w=2.16u l=0.18u
+    M1007 Y C a_1_56# vdd CMOSP w=2.16u l=0.18u
+   logic mismatches layout vs schematic: 0 / 32
+   worst delay  schematic   88.0 ps | layout (with parasitics)  112.0 ps  (+27%)
+
+== cg2f: 12 transistors extracted from layout
+    M1000 a_40_10# X0 a_30_10# gnd CMOSN w=1.62u l=0.18u
+    M1001 a_10_10# X1 Y gnd CMOSN w=1.08u l=0.18u
+    M1002 Y Y1 a_50_56# vdd CMOSP w=3.24u l=0.18u
+    M1003 a_1_56# Y1 vdd vdd CMOSP w=3.24u l=0.18u
+    M1004 a_30_10# Y0 gnd gnd CMOSN w=1.62u l=0.18u
+    M1005 a_50_56# X1 a_1_56# vdd CMOSP w=3.24u l=0.18u
+    M1006 a_40_10# Y1 Y gnd CMOSN w=1.62u l=0.18u
+    M1007 gnd Y1 a_10_10# gnd CMOSN w=1.08u l=0.18u
+    M1008 a_1_56# X0 Y vdd CMOSP w=2.16u l=0.18u
+    M1009 vdd X1 a_1_56# vdd CMOSP w=3.24u l=0.18u
+    M1010 Y X1 a_40_10# gnd CMOSN w=1.62u l=0.18u
+    M1011 Y Y0 a_1_56# vdd CMOSP w=2.16u l=0.18u
+   logic mismatches layout vs schematic: 0 / 32
+   worst delay  schematic  126.0 ps | layout (with parasitics)  174.0 ps  (+38%)
+
+== ck2f: 12 transistors extracted from layout
+    M1000 Y Y1 a_30_56# vdd CMOSP w=3.24u l=0.18u
+    M1001 a_10_10# X1 Y gnd CMOSN w=1.08u l=0.18u
+    M1002 a_10_10# Y0 gnd gnd CMOSN w=1.08u l=0.18u
+    M1003 a_1_56# Y1 vdd vdd CMOSP w=3.24u l=0.18u
+    M1004 a_30_10# X1 Y gnd CMOSN w=1.08u l=0.18u
+    M1005 gnd Y1 a_30_10# gnd CMOSN w=1.08u l=0.18u
+    M1006 a_1_56# X0 a_52_56# vdd CMOSP w=3.24u l=0.18u
+    M1007 Y Y1 a_10_10# gnd CMOSN w=1.08u l=0.18u
+    M1008 vdd X1 a_1_56# vdd CMOSP w=3.24u l=0.18u
+    M1009 a_52_56# Y0 Y vdd CMOSP w=3.24u l=0.18u
+    M1010 gnd X0 a_10_10# gnd CMOSN w=1.08u l=0.18u
+    M1011 a_30_56# X1 a_1_56# vdd CMOSP w=3.24u l=0.18u
+   logic mismatches layout vs schematic: 0 / 32
+   worst delay  schematic  126.0 ps | layout (with parasitics)  176.0 ps  (+40%)
+
+ALL MATCH
+
+== dffq: 11 transistors extracted from layout
+   captured-bit errors: layout 0 / schematic 0 (of 23 clock edges)
+   clk-to-Q  schematic 104.0 ps | layout (with parasitics) 136.0 ps

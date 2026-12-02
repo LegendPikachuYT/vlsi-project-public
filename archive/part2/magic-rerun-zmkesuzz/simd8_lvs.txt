@@ -1,0 +1,52 @@
+Class simd8:  Merged 76 devices.
+Class simd8:  Merged 2 devices.
+
+Subcircuit summary:
+Circuit 1: simd8                           |Circuit 2: simd8                           
+-------------------------------------------|-------------------------------------------
+pfet (585)                                 |pfet (585)                                 
+nfet (633)                                 |nfet (633)                                 
+Number of devices: 1218                    |Number of devices: 1218                    
+Number of nets: 661                        |Number of nets: 661                        
+---------------------------------------------------------------------------------------
+Netlists match with 183 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: simd8                           |Circuit 2: simd8                           
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+q_cout_lo                                  |q_cout_lo                                  
+q_s3                                       |q_s3                                       
+q_s2                                       |q_s2                                       
+q_s1                                       |q_s1                                       
+q_s0                                       |q_s0                                       
+q_s6                                       |q_s6                                       
+q_s4                                       |q_s4                                       
+q_cout                                     |q_cout                                     
+q_s5                                       |q_s5                                       
+q_s7                                       |q_s7                                       
+a6                                         |a6                                         
+a2                                         |a2                                         
+a7                                         |a7                                         
+a3                                         |a3                                         
+b2                                         |b2                                         
+b6                                         |b6                                         
+b3                                         |b3                                         
+b7                                         |b7                                         
+a0                                         |a0                                         
+a4                                         |a4                                         
+b4                                         |b4                                         
+b0                                         |b0                                         
+mode                                       |mode                                       
+a1                                         |a1                                         
+a5                                         |a5                                         
+b1                                         |b1                                         
+b5                                         |b5                                         
+c0                                         |c0                                         
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes simd8 and simd8 are equivalent.
+Circuits match uniquely.

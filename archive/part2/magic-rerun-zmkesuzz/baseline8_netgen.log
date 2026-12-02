@@ -1,0 +1,131 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file baseline8_lvs_lay.spice
+Reading netlist file baseline8_lvs_sch.spice
+Reading setup file /mnt/c/Users/krati/Documents/vlsi_project/magic/lvs_setup.tcl
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file baseline8_lvs.txt
+Logging to file "baseline8_lvs.txt" enabled
+Contents of circuit 1:  Circuit: 'baseline8'
+Circuit baseline8 contains 1286 device instances.
+  Class: pfet                  instances: 620
+  Class: nfet                  instances: 666
+Circuit contains 658 nets.
+Contents of circuit 2:  Circuit: 'baseline8'
+Circuit baseline8 contains 1212 device instances.
+  Class: pfet                  instances: 583
+  Class: nfet                  instances: 629
+Circuit contains 658 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'baseline8'
+Circuit baseline8 contains 1212 device instances.
+  Class: pfet                  instances: 583
+  Class: nfet                  instances: 629
+Circuit contains 658 nets.
+Contents of circuit 2:  Circuit: 'baseline8'
+Circuit baseline8 contains 1212 device instances.
+  Class: pfet                  instances: 583
+  Class: nfet                  instances: 629
+Circuit contains 658 nets.
+
+Circuit 1 contains 1212 devices, Circuit 2 contains 1212 devices.
+Circuit 1 contains 658 nets,    Circuit 2 contains 658 nets.
+
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Circuits match with 180 symmetries.
+Netlists match with 180 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "baseline8_lvs.txt" disabled
+LVS Done.

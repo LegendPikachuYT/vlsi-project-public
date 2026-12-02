@@ -1,0 +1,16 @@
+simulating 672 vectors (1008 ns)...
+functional errors: 0 / 671
+10 slowest transitions:
+    596.9 ps  A,B,C0 (12, 6, 1) -> (0, 7, 1)   slowest output s3 (LH)
+    596.1 ps  A,B,C0 (1, 9, 0) -> (6, 1, 1)   slowest output s3 (LH)
+    595.6 ps  A,B,C0 (8, 5, 1) -> (9, 14, 1)   slowest output s3 (LH)
+    594.0 ps  A,B,C0 (11, 2, 1) -> (3, 5, 1)   slowest output s3 (LH)
+    589.8 ps  A,B,C0 (15, 15, 0) -> (13, 10, 1)   slowest output s3 (LH)
+    581.5 ps  A,B,C0 (9, 0, 1) -> (3, 5, 1)   slowest output s3 (LH)
+    578.4 ps  A,B,C0 (8, 4, 0) -> (1, 6, 1)   slowest output s3 (LH)
+    559.8 ps  A,B,C0 (6, 13, 0) -> (7, 0, 1)   slowest output s3 (LH)
+    558.9 ps  A,B,C0 (14, 5, 0) -> (5, 3, 1)   slowest output s3 (LH)
+    556.0 ps  A,B,C0 (15, 11, 1) -> (5, 6, 1)   slowest output s2 (LH)
+hint vector C0 0->1 (A=1111,B=0000): 312.9 ps (slowest cout LH)
+hint vector C0 1->0 (A=1111,B=0000): 276.9 ps (slowest cout HL)
+worst-case tpd over all 551 transitions: 596.9 ps

@@ -1,0 +1,12 @@
+.subckt carrygate A B YB Y vdd gnd
+M0 YB A vdd vdd pfet w=1.62u l=0.18u
+M1 YB B vdd vdd pfet w=1.62u l=0.18u
+M2 YB B XN0/n1 gnd nfet w=1.62u l=0.18u
+M3 XN0/n1 A gnd gnd nfet w=1.62u l=0.18u
+M4 YB A vdd vdd pfet w=1.62u l=0.18u
+M5 YB B vdd vdd pfet w=1.62u l=0.18u
+M6 YB B XN1/n1 gnd nfet w=1.62u l=0.18u
+M7 XN1/n1 A gnd gnd nfet w=1.62u l=0.18u
+M8 Y YB vdd vdd pfet w=3.24u l=0.18u
+M9 Y YB gnd gnd nfet w=1.62u l=0.18u
+.ends

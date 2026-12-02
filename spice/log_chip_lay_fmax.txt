@@ -1,0 +1,8 @@
+T = 920 ps : 0 errors / 104
+T = 810 ps : 28 errors / 104
+T = 865 ps : 5 errors / 104
+T = 892 ps : 0 errors / 104
+T = 879 ps : 2 errors / 104
+T = 886 ps : 1 errors / 104
+T = 889 ps : 1 errors / 104
+SHORTEST WORKING PERIOD = 892 ps -> fmax = 1.120 GHz

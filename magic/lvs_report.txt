@@ -1,0 +1,37 @@
+Class chip:  Merged 36 devices.
+
+Subcircuit summary:
+Circuit 1: chip                            |Circuit 2: chip                            
+-------------------------------------------|-------------------------------------------
+pfet (291)                                 |pfet (291)                                 
+nfet (314)                                 |nfet (314)                                 
+Number of devices: 605                     |Number of devices: 605                     
+Number of nets: 330                        |Number of nets: 330                        
+---------------------------------------------------------------------------------------
+Netlists match with 90 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: chip                            |Circuit 2: chip                            
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+gnd                                        |gnd                                        
+a1                                         |a1                                         
+b1                                         |b1                                         
+c0                                         |c0                                         
+a0                                         |a0                                         
+b0                                         |b0                                         
+a2                                         |a2                                         
+a3                                         |a3                                         
+b2                                         |b2                                         
+b3                                         |b3                                         
+q_s2                                       |q_s2                                       
+q_s3                                       |q_s3                                       
+q_cout                                     |q_cout                                     
+q_s1                                       |q_s1                                       
+q_s0                                       |q_s0                                       
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes chip and chip are equivalent.
+Circuits match uniquely.

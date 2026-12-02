@@ -1,0 +1,74 @@
+# OUR FINAL DESIGN: 4-bit conditional-sum carry-lookahead adder (v6), gate level
+# Every sum is precomputed for both values of the carry into its 2-bit block and for both values of C0, then picked by transmission-gate muxes. Course: VLSI Design, Kratik Kratik.
+# Format: <instance> <gate> <pin>=<net> ...   (vdd/gnd omitted)
+# Net names: a0..a3, b0..b3 = inputs ; a0b..b3b = their complements (from the flip-flops)
+#            c0 / c0b = carry-in and complement ; s0..s3, cout = outputs
+#
+# Gate functions:
+#   AOI22  Y = NOT((A AND B) OR (C AND D))
+#   CG2F   Y = NOT((X1 AND Y1) OR ((X1 OR Y1) AND X0 AND Y0))   [2-bit group-generate, inverted]
+#   CK2F   Y = NOT((X1 AND Y1) OR ((X1 OR Y1) AND (X0 OR Y0)))  [2-bit generate-or-propagate, inverted]
+#   NAND2  Y = NOT(A AND B)
+#   NOR2   Y = NOT(A OR B)
+#   TG     transmission gate: OUT = IN when EN=1 (ENB=0), else open
+
+# Level 1
+# (sizing: XC1-XC4 and XX1-XX2 are built at 2x drive as two parallel copies - same logic)
+XC1     CG2F   X1=a1  Y1=b1  X0=a0  Y0=b0  Y=g10b
+XC2     CK2F   X1=a1b  Y1=b1b  X0=a0b  Y0=b0b  Y=g10
+XC3     CK2F   X1=a1  Y1=b1  X0=a0  Y0=b0  Y=h12b
+XC4     CG2F   X1=a1b  Y1=b1b  X0=a0b  Y0=b0b  Y=h12
+XC5     CG2F   X1=a3  Y1=b3  X0=a2  Y0=b2  Y=g32b
+XC6     CK2F   X1=a3b  Y1=b3b  X0=a2b  Y0=b2b  Y=g32
+XC7     CK2F   X1=a3  Y1=b3  X0=a2  Y0=b2  Y=h32b
+XC8     CG2F   X1=a3b  Y1=b3b  X0=a2b  Y0=b2b  Y=h32
+XG0     NOR2   A=a0b  B=b0b  Y=g0
+XGB0    NAND2  A=a0  B=b0  Y=gb0
+XT0     NAND2  A=a0b  B=b0b  Y=t0
+XTB0    NOR2   A=a0  B=b0  Y=tb0
+XG2     NOR2   A=a2b  B=b2b  Y=g2
+XGB2    NAND2  A=a2  B=b2  Y=gb2
+XT2     NAND2  A=a2b  B=b2b  Y=t2
+XTB2    NOR2   A=a2  B=b2  Y=tb2
+XP0     AOI22  A=a0  B=b0  C=a0b  D=b0b  Y=p0
+XP1     AOI22  A=a1  B=b1  C=a1b  D=b1b  Y=p1
+XP2     AOI22  A=a2  B=b2  C=a2b  D=b2b  Y=p2
+XP3     AOI22  A=a3  B=b3  C=a3b  D=b3b  Y=p3
+XPB0    AOI22  A=a0  B=b0b  C=a0b  D=b0  Y=pb0
+XPB1    AOI22  A=a1  B=b1b  C=a1b  D=b1  Y=pb1
+XPB2    AOI22  A=a2  B=b2b  C=a2b  D=b2  Y=pb2
+XPB3    AOI22  A=a3  B=b3b  C=a3b  D=b3  Y=pb3
+
+# Level 2 : S3 candidates
+XX1     AOI22  A=p3  B=g2  C=pb3  D=gb2  Y=x3g
+XX2     AOI22  A=p3  B=t2  C=pb3  D=tb2  Y=x3t
+
+# Mux level 1 (select = block carry-in for C0 = 0 / 1)
+XU10A   TG     IN=pb1  OUT=s1_0  EN=g0  ENB=gb0
+XU10B   TG     IN=p1  OUT=s1_0  EN=gb0  ENB=g0
+XU11A   TG     IN=pb1  OUT=s1_1  EN=t0  ENB=tb0
+XU11B   TG     IN=p1  OUT=s1_1  EN=tb0  ENB=t0
+XU20A   TG     IN=pb2  OUT=s2_0  EN=g10  ENB=g10b
+XU20B   TG     IN=p2  OUT=s2_0  EN=g10b  ENB=g10
+XU21A   TG     IN=pb2  OUT=s2_1  EN=h12  ENB=h12b
+XU21B   TG     IN=p2  OUT=s2_1  EN=h12b  ENB=h12
+XU30A   TG     IN=x3t  OUT=s3_0  EN=g10  ENB=g10b
+XU30B   TG     IN=x3g  OUT=s3_0  EN=g10b  ENB=g10
+XU31A   TG     IN=x3t  OUT=s3_1  EN=h12  ENB=h12b
+XU31B   TG     IN=x3g  OUT=s3_1  EN=h12b  ENB=h12
+XU40A   TG     IN=h32  OUT=c4_0  EN=g10  ENB=g10b
+XU40B   TG     IN=g32  OUT=c4_0  EN=g10b  ENB=g10
+XU41A   TG     IN=h32  OUT=c4_1  EN=h12  ENB=h12b
+XU41B   TG     IN=g32  OUT=c4_1  EN=h12b  ENB=h12
+
+# Mux level 2 : C0 select, drives the outputs
+XV0A    TG     IN=pb0  OUT=s0  EN=c0  ENB=c0b
+XV0B    TG     IN=p0  OUT=s0  EN=c0b  ENB=c0
+XV1A    TG     IN=s1_1  OUT=s1  EN=c0  ENB=c0b
+XV1B    TG     IN=s1_0  OUT=s1  EN=c0b  ENB=c0
+XV2A    TG     IN=s2_1  OUT=s2  EN=c0  ENB=c0b
+XV2B    TG     IN=s2_0  OUT=s2  EN=c0b  ENB=c0
+XV3A    TG     IN=s3_1  OUT=s3  EN=c0  ENB=c0b
+XV3B    TG     IN=s3_0  OUT=s3  EN=c0b  ENB=c0
+XV4A    TG     IN=c4_1  OUT=cout  EN=c0  ENB=c0b
+XV4B    TG     IN=c4_0  OUT=cout  EN=c0b  ENB=c0

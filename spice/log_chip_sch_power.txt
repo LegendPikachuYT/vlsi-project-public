@@ -1,0 +1,1 @@
+T = 505 ps (1.980 GHz): 0 errors / 40 cycles, Pavg total = 6209.3 uW

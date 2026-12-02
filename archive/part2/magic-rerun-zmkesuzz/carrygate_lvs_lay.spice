@@ -1,0 +1,16 @@
+* NGSPICE file created from carrygate.ext - technology: scmos
+
+.subckt carrygate A B YB Y vdd gnd
+M1000 vdd B YB vdd pfet w=1.62u l=0.18u
+M1001 a_10_10# A gnd gnd nfet w=1.62u l=0.18u
+M1002 vdd B YB vdd pfet w=1.62u l=0.18u
+M1003 Y YB vdd vdd pfet w=1.62u l=0.18u
+M1004 YB A vdd vdd pfet w=1.62u l=0.18u
+M1005 Y YB vdd vdd pfet w=1.62u l=0.18u
+M1006 YB B a_44_10# gnd nfet w=1.62u l=0.18u
+M1007 YB B a_10_10# gnd nfet w=1.62u l=0.18u
+M1008 Y YB gnd gnd nfet w=0.81u l=0.18u
+M1009 YB A vdd vdd pfet w=1.62u l=0.18u
+M1010 a_44_10# A gnd gnd nfet w=1.62u l=0.18u
+M1011 Y YB gnd gnd nfet w=0.81u l=0.18u
+.ends

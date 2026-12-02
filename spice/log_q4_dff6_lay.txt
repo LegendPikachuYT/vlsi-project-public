@@ -1,0 +1,7 @@
+D rise: clk->Q nominal 160.5 ps, setup 35.0 ps
+D fall: clk->Q nominal 155.6 ps, setup 85.0 ps
+hold (D held at 1): -50.0 ps
+hold (D held at 0): -5.0 ps
+
+SUMMARY  tclk-q = 160.5 ps (rise 160.5, fall 155.6)
+         tsetup = 85.0 ps   thold = -5.0 ps

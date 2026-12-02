@@ -1,0 +1,7 @@
+SIMD8 mode=1: functional errors 0 / 170
+   364.8 ps  (213, 233, 0, 1) -> (26, 182, 0, 1)  (cout_lo)
+   361.7 ps  (225, 100, 0, 1) -> (255, 2, 0, 1)  (cout_lo)
+   341.1 ps  (17, 9, 1, 1) -> (159, 17, 0, 1)  (cout_lo)
+   334.8 ps  (197, 81, 1, 1) -> (86, 253, 0, 1)  (cout_lo)
+   330.0 ps  (0, 0, 0, 1) -> (238, 231, 0, 1)  (cout_lo)
+  WORST tpd = 364.8 ps ; adder-core average power = 882.0 uW (vector period 1.50 ns)

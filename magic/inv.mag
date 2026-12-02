@@ -1,0 +1,79 @@
+magic
+tech scmos
+timestamp 1794508302
+<< nwell >>
+rect -6 50 30 110
+<< ntransistor >>
+rect 8 10 10 16
+<< ptransistor >>
+rect 8 56 10 68
+<< ndiffusion >>
+rect 1 15 8 16
+rect 1 11 2 15
+rect 6 11 8 15
+rect 1 10 8 11
+rect 10 15 21 16
+rect 10 11 16 15
+rect 20 11 21 15
+rect 10 10 21 11
+<< pdiffusion >>
+rect 1 61 8 68
+rect 1 57 2 61
+rect 6 57 8 61
+rect 1 56 8 57
+rect 10 61 21 68
+rect 10 57 16 61
+rect 20 57 21 61
+rect 10 56 21 57
+<< ndcontact >>
+rect 2 11 6 15
+rect 16 11 20 15
+<< pdcontact >>
+rect 2 57 6 61
+rect 16 57 20 61
+<< psubstratepcontact >>
+rect 2 1 6 5
+rect 10 1 14 5
+rect 18 1 22 5
+<< nsubstratencontact >>
+rect 2 101 6 105
+rect 10 101 14 105
+rect 18 101 22 105
+<< polysilicon >>
+rect 8 68 10 71
+rect 8 42 10 56
+rect 8 16 10 38
+rect 8 7 10 10
+<< polycontact >>
+rect 7 38 11 42
+<< metal1 >>
+rect 0 105 24 106
+rect 0 101 2 105
+rect 6 101 10 105
+rect 14 101 18 105
+rect 22 101 24 105
+rect 0 100 24 101
+rect 2 61 6 100
+rect 16 49 20 57
+rect 7 42 11 44
+rect 16 15 20 44
+rect 2 6 6 11
+rect 0 5 24 6
+rect 0 1 2 5
+rect 6 1 10 5
+rect 14 1 18 5
+rect 22 1 24 5
+rect 0 0 24 1
+<< m123contact >>
+rect 7 44 12 49
+rect 16 44 21 49
+<< labels >>
+rlabel metal1 0 0 24 6 0 gnd
+port 1 nsew default bidirectional
+rlabel metal1 0 100 24 106 0 vdd
+port 2 nsew default bidirectional
+rlabel metal1 7 38 11 42 0 A
+port 3 nsew default input
+rlabel metal1 16 44 20 48 0 Y
+port 4 nsew default output
+<< end >>

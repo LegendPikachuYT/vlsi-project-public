@@ -1,0 +1,131 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file simd8_lvs_lay.spice
+Reading netlist file simd8_lvs_sch.spice
+Reading setup file /mnt/c/Users/krati/Documents/vlsi_project/magic/lvs_setup.tcl
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file simd8_lvs.txt
+Logging to file "simd8_lvs.txt" enabled
+Contents of circuit 1:  Circuit: 'simd8'
+Circuit simd8 contains 1294 device instances.
+  Class: pfet                  instances: 624
+  Class: nfet                  instances: 670
+Circuit contains 661 nets.
+Contents of circuit 2:  Circuit: 'simd8'
+Circuit simd8 contains 1220 device instances.
+  Class: pfet                  instances: 587
+  Class: nfet                  instances: 633
+Circuit contains 661 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'simd8'
+Circuit simd8 contains 1218 device instances.
+  Class: pfet                  instances: 585
+  Class: nfet                  instances: 633
+Circuit contains 661 nets.
+Contents of circuit 2:  Circuit: 'simd8'
+Circuit simd8 contains 1218 device instances.
+  Class: pfet                  instances: 585
+  Class: nfet                  instances: 633
+Circuit contains 661 nets.
+
+Circuit 1 contains 1218 devices, Circuit 2 contains 1218 devices.
+Circuit 1 contains 661 nets,    Circuit 2 contains 661 nets.
+
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Combined 2 parallel devices.
+Circuits match with 183 symmetries.
+Netlists match with 183 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "simd8_lvs.txt" disabled
+LVS Done.

@@ -1,0 +1,8 @@
+VCD info: dumpfile tb_cla4.vcd opened for output.
+cla4 exhaustive: 512 vectors, 0 errors
+A=F B=0 cin=0 -> cout=0 sum=f
+A=F B=0 cin=1 -> cout=1 sum=0  (full carry propagate)
+A=8 B=8 cin=0 -> cout=1 sum=0  (generate at MSB)
+registered: 7+9 -> cout=1 sum=0 (exp 1_0)
+ALL TESTS PASSED
+/mnt/c/Users/krati/Documents/vlsi_project/verilog/tb_cla4.v:60: $finish called at 550000 (1ps)

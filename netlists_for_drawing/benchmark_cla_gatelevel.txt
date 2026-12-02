@@ -1,0 +1,52 @@
+# BENCHMARK: conventional 4-bit carry-lookahead adder (XOR / AND / OR), gate level
+# p=XOR, g=AND, every carry c(i+1) = OR of AND-terms including C0 (built as NAND-NAND), sum = p XOR c. Course: VLSI Design, Kratik Kratik.
+# Format: <instance> <gate> <pin>=<net> ...   (vdd/gnd omitted)
+# Net names: a0..a3, b0..b3 = inputs ; a0b..b3b = their complements (from the flip-flops)
+#            c0 / c0b = carry-in and complement ; s0..s3, cout = outputs
+#
+# Gate functions:
+#   AOI22  Y = NOT((A AND B) OR (C AND D))
+#   INV    Y = NOT A
+#   NAND2  Y = NOT(A AND B)
+#   NAND3  Y = NOT(A AND B AND C)
+#   NAND4  Y = NOT(A AND B AND C AND D)
+#   NAND5  Y = NOT(A AND B AND C AND D AND E)
+XP0     AOI22  A=a0  B=b0  C=a0b  D=b0b  Y=p0
+XPB0    AOI22  A=a0  B=b0b  C=a0b  D=b0  Y=pb0
+XGN0    NAND2  A=a0  B=b0  Y=gn0
+XG0     INV    A=gn0  Y=g0
+XP1     AOI22  A=a1  B=b1  C=a1b  D=b1b  Y=p1
+XPB1    AOI22  A=a1  B=b1b  C=a1b  D=b1  Y=pb1
+XGN1    NAND2  A=a1  B=b1  Y=gn1
+XG1     INV    A=gn1  Y=g1
+XP2     AOI22  A=a2  B=b2  C=a2b  D=b2b  Y=p2
+XPB2    AOI22  A=a2  B=b2b  C=a2b  D=b2  Y=pb2
+XGN2    NAND2  A=a2  B=b2  Y=gn2
+XG2     INV    A=gn2  Y=g2
+XP3     AOI22  A=a3  B=b3  C=a3b  D=b3b  Y=p3
+XPB3    AOI22  A=a3  B=b3b  C=a3b  D=b3  Y=pb3
+XGN3    NAND2  A=a3  B=b3  Y=gn3
+XG3     INV    A=gn3  Y=g3
+XT0_0   NAND2  A=p0  B=c0  Y=T0_0_n
+XC1     NAND2  A=gn0  B=T0_0_n  Y=c1
+XCB1    INV    A=c1  Y=c1b
+XT1_1   NAND2  A=p1  B=g0  Y=T1_1_n
+XT1_2   NAND3  A=p1  B=p0  C=c0  Y=T1_2_n
+XC2     NAND3  A=gn1  B=T1_1_n  C=T1_2_n  Y=c2
+XCB2    INV    A=c2  Y=c2b
+XT2_3   NAND2  A=p2  B=g1  Y=T2_3_n
+XT2_4   NAND3  A=p2  B=p1  C=g0  Y=T2_4_n
+XT2_5   NAND4  A=p2  B=p1  C=p0  D=c0  Y=T2_5_n
+XC3     NAND4  A=gn2  B=T2_3_n  C=T2_4_n  D=T2_5_n  Y=c3
+XCB3    INV    A=c3  Y=c3b
+XT3_6   NAND2  A=p3  B=g2  Y=T3_6_n
+XT3_7   NAND3  A=p3  B=p2  C=g1  Y=T3_7_n
+XT3_8   NAND4  A=p3  B=p2  C=p1  D=g0  Y=T3_8_n
+XT3_9   NAND5  A=p3  B=p2  C=p1  D=p0  E=c0  Y=T3_9_n
+XC4     NAND5  A=gn3  B=T3_6_n  C=T3_7_n  D=T3_8_n  E=T3_9_n  Y=c4
+XCB4    INV    A=c4  Y=c4b
+XS0     AOI22  A=p0  B=c0  C=pb0  D=c0b  Y=s0
+XS1     AOI22  A=p1  B=c1  C=pb1  D=c1b  Y=s1
+XS2     AOI22  A=p2  B=c2  C=pb2  D=c2b  Y=s2
+XS3     AOI22  A=p3  B=c3  C=pb3  D=c3b  Y=s3
+XCO     INV    A=c4b  Y=cout

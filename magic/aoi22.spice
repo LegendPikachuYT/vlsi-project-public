@@ -1,0 +1,48 @@
+* NGSPICE file created from aoi22.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt aoi22 gnd vdd A B C D Y
+M1000 gnd D a_30_10# Gnd nfet w=1.08u l=0.18u
++  ad=1.3608p pd=6.84u as=0.7776p ps=3.6u
+M1001 a_10_10# A gnd Gnd nfet w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0p ps=0u
+M1002 a_1_56# B vdd vdd pfet w=2.16u l=0.18u
++  ad=4.2768p pd=16.92u as=1.5552p ps=5.76u
+M1003 a_30_10# C Y Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1004 Y B a_10_10# Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_1_56# D Y vdd pfet w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1006 vdd A a_1_56# vdd pfet w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 Y C a_1_56# vdd pfet w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 C D 0.03fF
+C1 a_1_56# D 0.01fF
+C2 gnd Y 0.03fF
+C3 vdd A 0.06fF
+C4 A B 0.03fF
+C5 a_1_56# A 0.01fF
+C6 vdd Y 0.04fF
+C7 Y B 0.16fF
+C8 vdd B 0.06fF
+C9 C Y 0.24fF
+C10 vdd C 0.06fF
+C11 a_1_56# Y 0.01fF
+C12 vdd a_1_56# 0.21fF
+C13 a_1_56# B 0.01fF
+C14 a_1_56# C 0.01fF
+C15 D Y 0.01fF
+C16 vdd D 0.06fF
+C17 a_1_56# Gnd 0.00fF
+C18 gnd Gnd 0.19fF
+C19 Y Gnd 0.13fF
+C20 D Gnd 0.29fF
+C21 C Gnd 0.30fF
+C22 B Gnd 0.29fF
+C23 A Gnd 0.32fF
+C24 vdd Gnd -0.86fF
+.ends
+

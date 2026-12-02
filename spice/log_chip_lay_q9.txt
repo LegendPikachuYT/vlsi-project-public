@@ -1,0 +1,11 @@
+tp_cout_c0fall     103.8 ps
+tp_cout_c0rise     106.1 ps
+tp_s0_c0fall       100.8 ps
+tp_s0_c0rise        78.1 ps
+tp_s1_c0fall       117.8 ps
+tp_s1_c0rise        91.2 ps
+tp_s2_c0fall       125.2 ps
+tp_s2_c0rise       103.5 ps
+tp_s3_c0fall       138.0 ps
+tp_s3_c0rise       110.7 ps
+tpd,max (hint vector) = 138.0 ps

@@ -1,0 +1,127 @@
+{
+  "baseline8_m0": {
+    "worst": {
+      "ps": 1447.4795150624705,
+      "prev": [
+        5,
+        1,
+        1
+      ],
+      "next": [
+        6,
+        11,
+        0
+      ],
+      "out": "s4"
+    },
+    "clock": {
+      "pass_ps": 1800,
+      "fail_ps": 1791
+    },
+    "hint": {
+      "s0_tphl_rise": 76.60222,
+      "s0_tplh_fall": 98.23944,
+      "s1_tphl_rise": 95.55551,
+      "s1_tplh_fall": 112.0602,
+      "s2_tphl_rise": 98.38961,
+      "s2_tplh_fall": 117.92769999999999,
+      "s3_tphl_rise": 92.43838,
+      "s3_tplh_fall": 112.6871,
+      "s4_tphl_rise": 841.3921,
+      "s4_tplh_fall": 731.2655,
+      "s5_tphl_rise": 899.0918,
+      "s5_tplh_fall": 781.9051999999999,
+      "s6_tphl_rise": 890.0097000000001,
+      "s6_tplh_fall": 787.1174,
+      "s7_tphl_rise": 889.5758999999999,
+      "s7_tplh_fall": 773.8039,
+      "cout_lo_tplh_rise": 621.5673999999999,
+      "cout_lo_tphl_fall": 387.6059,
+      "cout_tplh_rise": 1045.615,
+      "cout_tphl_fall": 824.8207
+    },
+    "common_ps": 1800,
+    "power_w": 0.0056507868,
+    "own_power_w": 0.0056507868
+  },
+  "simd8_m0": {
+    "worst": {
+      "ps": 1228.7887219526456,
+      "prev": [
+        55,
+        205,
+        0
+      ],
+      "next": [
+        148,
+        197,
+        0
+      ],
+      "out": "s4"
+    },
+    "clock": {
+      "pass_ps": 1527,
+      "fail_ps": 1519
+    },
+    "hint": {
+      "s0_tphl_rise": 76.84473000000001,
+      "s0_tplh_fall": 98.67751,
+      "s1_tphl_rise": 95.6198,
+      "s1_tplh_fall": 112.2035,
+      "s2_tphl_rise": 98.50394,
+      "s2_tplh_fall": 118.37929999999999,
+      "s3_tphl_rise": 92.53408999999999,
+      "s3_tplh_fall": 113.2741,
+      "s4_tphl_rise": 704.6415999999999,
+      "s4_tplh_fall": 804.4308,
+      "s5_tphl_rise": 713.9202,
+      "s5_tplh_fall": 821.5098,
+      "s6_tphl_rise": 720.7669999999999,
+      "s6_tplh_fall": 839.6978,
+      "s7_tphl_rise": 713.2419,
+      "s7_tplh_fall": 821.4994999999999,
+      "cout_lo_tplh_rise": 313.6406,
+      "cout_lo_tphl_fall": 247.424,
+      "cout_tplh_rise": 657.3961,
+      "cout_tphl_fall": 721.3927
+    },
+    "common_ps": 1800,
+    "power_w": 0.0056445282,
+    "own_power_w": 0.006654826799999999
+  },
+  "simd8_m1": {
+    "worst": {
+      "ps": 778.5738264293032,
+      "prev": [
+        5,
+        1,
+        1
+      ],
+      "next": [
+        6,
+        11,
+        0
+      ],
+      "out": "cout_lo"
+    },
+    "clock": {
+      "pass_ps": 1148,
+      "fail_ps": 1138
+    },
+    "hint": {
+      "s0_tphl_rise": 76.84402,
+      "s0_tplh_fall": 98.69361,
+      "s1_tphl_rise": 95.61959,
+      "s1_tplh_fall": 112.2169,
+      "s2_tphl_rise": 98.50374,
+      "s2_tplh_fall": 118.3931,
+      "s3_tphl_rise": 92.53383000000001,
+      "s3_tplh_fall": 113.2898,
+      "cout_lo_tplh_rise": 311.6113,
+      "cout_lo_tphl_fall": 247.2562
+    },
+    "common_ps": 1800,
+    "power_w": 0.0054735948,
+    "own_power_w": 0.008602021800000002
+  }
+}

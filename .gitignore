@@ -1,0 +1,45 @@
+# Local demo notes, draft slides, and tool state
+/PART2_VIVA_HELP.txt
+/VLSI_VIVA_COMMANDS.txt
+/*_midevals.pptx
+.Xil/
+/clockInfo.txt
+/vivado_featurestore.json
+*.jou
+*.lic
+__pycache__/
+*.pyc
+*.vvp
+*.dat
+
+# Keep only the Python runners used by the shared demo commands
+*.py
+!/spice/run_adder_comb.py
+!/spice/run_chip.py
+!/spice/run_dff.py
+!/spice/run_full.py
+!/magic/lvs.py
+
+# Compiled simulations and transient demo files
+/verilog/cla
+/verilog/simd_rtl
+/verilog/*.vcd
+/archive/part2/magic-rerun-zmkesuzz/simd_rtl
+/archive/part2/magic-rerun-zmkesuzz/*.vcd
+/archive/part2/magic-rerun-zmkesuzz/viva-hint.sp
+/archive/part2/magic-rerun-zmkesuzz/simd8-demo-lvs.txt
+
+# Archive working files locally. Share the Part II demo and selected results.
+/archive/*
+!/archive/part2/
+/archive/part2/*
+!/archive/part2/README.md
+!/archive/part2/magic-rerun-zmkesuzz/
+!/archive/part2/output/
+/archive/part2/output/*
+!/archive/part2/output/PART_II_RESULTS.md
+!/archive/part2/output/*.png
+!/archive/part2/output/*_results.json
+!/archive/part2/output/*-clock-confirm-*.log
+!/archive/part2/output/*-own-fmax-power.log
+!/archive/part2/output/simd_rtl.log

@@ -1,0 +1,2 @@
+T = 500 ps (2.00 GHz), 0 errors / 41 cycles, random inputs
+Pavg adder = 1252.6 uW, flip-flops+clock = 4784.6 uW, loads = 61.8 uW, total = 6099.0 uW

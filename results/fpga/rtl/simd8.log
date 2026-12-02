@@ -1,0 +1,8 @@
+SIMD_MODE=0 (8-bit) : 131072 vectors, 0 errors (baseline 0)
+SIMD_MODE=1 (2x4-bit): 131072 vectors, 0 errors
+VCD info: dumpfile tb_simd_adder8.vcd opened for output.
+0x0F+0x01 mode0 -> 10 cout=0 (exp 10)
+0x0F+0x01 mode1 -> 00 lanes, cout_lo=1 (exp 00, lane0 carry=1)
+0xFF+0x00+1 mode0 -> 00 cout=1 (exp 00,1)
+ALL TESTS PASSED
+/mnt/c/Users/krati/Documents/vlsi_project/verilog/tb_simd_adder8.v:74: $finish called at 262147000 (1ps)

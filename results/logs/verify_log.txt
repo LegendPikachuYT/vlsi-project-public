@@ -1,0 +1,43 @@
+=== 1. Verilog (exhaustive testbenches) ===
+cla4 exhaustive: 512 vectors, 0 errors
+ALL TESTS PASSED
+SIMD_MODE=0 (8-bit) : 131072 vectors, 0 errors (baseline 0)
+SIMD_MODE=1 (2x4-bit): 131072 vectors, 0 errors
+ALL TESTS PASSED
+=== 2. Q9 hint vector (.meas) ===
+tphl_cout           =  5.472761e-11 targ=  3.193042e-09 trig=  3.138315e-09
+tphl_s0             =  5.214948e-11 targ=  1.189256e-09 trig=  1.137106e-09
+tphl_s1             =  6.227916e-11 targ=  1.199386e-09 trig=  1.137106e-09
+tphl_s2             =  6.236821e-11 targ=  1.199475e-09 trig=  1.137106e-09
+tphl_s3             =  6.239246e-11 targ=  1.199499e-09 trig=  1.137106e-09
+tplh_cout           =  8.163504e-11 targ=  1.218741e-09 trig=  1.137106e-09
+tplh_s0             =  6.024042e-11 targ=  3.198555e-09 trig=  3.138315e-09
+tplh_s1             =  8.039302e-11 targ=  3.218708e-09 trig=  3.138315e-09
+tplh_s2             =  8.027984e-11 targ=  3.218595e-09 trig=  3.138315e-09
+tplh_s3             =  8.027162e-11 targ=  3.218586e-09 trig=  3.138315e-09
+=== 3. Q4 flip-flop clk-to-Q / setup / hold (~3 min) ===
+SUMMARY  tclk-q = 116.6 ps (rise 104.0, fall 116.6)
+         tsetup = 55.0 ps   thold = 5.0 ps
+=== 4. Adder v6, every input + worst case (~3 min) ===
+functional errors: 0 / 671
+hint vector C0 0->1 (A=1111,B=0000): 81.8 ps (slowest cout LH)
+hint vector C0 1->0 (A=1111,B=0000): 80.6 ps (slowest s1 LH)
+worst-case tpd over all 614 transitions: 317.9 ps
+=== 5. Benchmark CLA, same setup (~3 min) ===
+functional errors: 0 / 671
+hint vector C0 0->1 (A=1111,B=0000): 347.1 ps (slowest cout LH)
+hint vector C0 1->0 (A=1111,B=0000): 321.0 ps (slowest cout HL)
+worst-case tpd over all 435 transitions: 622.7 ps
+=== 6. Full clocked circuit at fmax (534 ps) and 531 ps ===
+T = 534 ps : 0 errors / 116 cycles
+T = 531 ps : 1 errors / 116 cycles
+=== 7. Power at fmax ===
+T = 534 ps (1.87 GHz), 0 errors / 41 cycles, random inputs
+Pavg adder = 1180.3 uW, flip-flops+clock = 3938.1 uW, loads = 62.9 uW, total = 5181.3 uW
+=== 8. Report plots -> ../results/plots ===
+saved Q1_9_hint_vector.png
+saved Q1_4_dff_setup.png
+saved Q1_4_dff_clk_to_q.png
+saved Q1_6_full_circuit.png
+saved Q1_11_power_current.png
+ALL DONE
